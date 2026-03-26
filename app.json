@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Flow Pilot",
+    "slug": "flow-pilot",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#0F1424"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0F1424"
+      }
+    }
+  }
+}
